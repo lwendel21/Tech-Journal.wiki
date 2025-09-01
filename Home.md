@@ -1,1 +1,1 @@
-Tech Journal Week 1: Didn't have a GitHub Wiki Set up and was unable to record while events were still fresh in mind
+NET-150 Week 1: Didn't have a GitHub Wiki Set up and was unable to record while events were still fresh in mind
